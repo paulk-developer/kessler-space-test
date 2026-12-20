@@ -1,3 +1,10 @@
+"""
+Description: 
+
+Usage: 
+
+Attributes:
+"""
 class debris-obj:   
     parts = 0
     speed = 0

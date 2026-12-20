@@ -1,11 +1,3 @@
-"""
-Description: 
-
-Usage: 
-
-Attributes:
-"""
-
 class debris_obj:   
     positionx = 0
     positiony = 0

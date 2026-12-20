@@ -1,12 +1,16 @@
 """
-Description: 
+Description: Simple Kessler Syndrome simulation depicted with cellular automata 
+representing space with cells with four neighbors.
 
-Usage: 
+Usage: Run the script using python3 in the terminal with this usage:
+python3 (filename)
 
 Attributes:
+
 """
 
-class debris_obj:   
+class debris_obj: 
+    size = 0  
     positionx = 0
     positiony = 0
     parts = 0
@@ -27,12 +31,16 @@ class debris_obj:
     def surrounding_check():
         
     def collide(debris2):
-        
+        collisiondirection = debris2.direction
+
     def orbit_decay():
 
     def set_position(x, y):
 
     def set_neighbors():
+
+    def move():
+        while 
         
 def create_grid():
     rows = 100

@@ -1,21 +1,19 @@
 """
-Description: 
+Description: Simple Kessler Syndrome simulation depicted with cellular automata 
+representing space with cells with four neighbors.
 
-Usage: 
+Usage: Run the script using python3 in the terminal with this usage:
+python3 (filename)
 
 Attributes:
+
 """
 
-class debris_obj:   
-    #Constant:
-    #Consider EARTH_RADIUS = 6371000 (meters)
-    #Consider different name: debris_altitude
-    earth_height = 100 #distance debris is from earth's surface
-
-    positionx = 0 #Use a separator: i.e. position_x or pos_x or x_pos
-    positiony = 0  #Use a separator: i.e. position_y or pos_y or y_pos
-
-    parts = 0 # debris can break into additional pieces
+class debris_obj: 
+    size = 0  
+    positionx = 0
+    positiony = 0
+    parts = 0
     speed = 0
     direction = 0 # initial cardinal direction of debris
 
@@ -35,13 +33,16 @@ class debris_obj:
 
     #Describe this function.    
     def collide(debris2):
+        collisiondirection = debris2.direction
 
-    #Describe this function: falling height.
     def orbit_decay():
 
     def set_position(x, y):
 
     def set_neighbors():
+
+    def move():
+        while 
         
 def create_grid():
     rows = 100

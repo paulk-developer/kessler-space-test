@@ -15,21 +15,23 @@ class debris_obj:
     positiony = 0
     parts = 0
     speed = 0
-    direction = 0
-    mass = 0
-    earth_height = 100
+    direction = 0 # initial cardinal direction of debris
+
     left_neighbor = grid[positionx-1][positiony]
     right_neighbor = grid[positionx+1][positiony]
     upper_neighbor = grid[positionx][positiony-1]
     lower_neighbor = grid[positionx][positiony+1]
+
     def __init__(self, numparts, speed, direction, mass, earth_height, positionx, positiony):
         self.parts = numparts
         self.speed = speed
         self.direction = direction
         self.mass = mass
         self.earth_height = earth_height
-    def surrounding_check():
-        
+
+    def surrounding_check(): #consider if needed
+
+    #Describe this function.    
     def collide(debris2):
         collisiondirection = debris2.direction
 
@@ -45,12 +47,16 @@ class debris_obj:
 def create_grid():
     rows = 100
     cols = 100
-    grid = [][]
-    for i in range(cols):
-        for j in range(rows)
-            newobj = debris_obj(1, 100, 1, 100, 100, i, j) 
-            grid[i][j] += newobj
+    grid = [][] #Consider grid = []
 
+    for i in range(cols): #Consider for i in range(row):
+        #Consider creation of a new row, so row = []
+        for j in range(rows) #Consider traversing columns, so for j in range(cols):
+            newobj = debris_obj(1, 100, 1, 100, 100, i, j) #Variable naming: new_obj
+            grid[i][j] += newobj #Consider deleting, try row.append(new_obj)
+        #Consider grid.append(row)
+    
+    #Missing Return: grid
 
 def simulation():
 
